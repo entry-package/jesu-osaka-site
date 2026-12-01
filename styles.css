@@ -847,6 +847,51 @@ article[id] {
 .past-events {
   padding-top: 0;
 }
+.contact-title span {
+  display: inline-block;
+  white-space: nowrap;
+}
+.contact-form-link {
+  margin-top: 20px;
+}
+.contact-guide {
+  padding-top: clamp(32px, 5vw, 64px);
+  padding-bottom: 0;
+}
+.contact-guide .section-heading {
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-bottom: 20px;
+}
+.contact-guide .section-heading .route-link {
+  margin-top: 0;
+}
+.contact-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+.contact-guide-card {
+  padding: clamp(16px, 2.25vw, 28px);
+  border-top: 2px solid var(--red);
+  background: var(--paper);
+}
+.contact-guide-card h3 {
+  font-size: clamp(17px, 1.6vw, 21px);
+}
+.contact-guide-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.contact-guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+#contact-form {
+  scroll-margin-top: 0;
+}
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
@@ -1642,6 +1687,9 @@ article[id] {
   .page-hero h1 {
     font-size: 29px;
   }
+  .page-hero .contact-title {
+    font-size: clamp(23px, 6.5vw, 29px);
+  }
   .page-hero .lead {
     font-size: 12px;
     margin-top: 18px;
@@ -1658,6 +1706,9 @@ article[id] {
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 45px;
+  }
+  .contact-guide-grid {
+    grid-template-columns: 1fr;
   }
   .form-card h2 {
     font-size: 23px;
